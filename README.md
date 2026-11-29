@@ -72,13 +72,3 @@ drwxr-xr-x  Object-Oriented Programming
 
 seonhaa@github ~ % █
 ```
-
----
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=seonhaa&color=39ff88&style=flat-square&label=PROFILE+VIEWS"/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=40&section=footer" width="100%"/>
-
-</div>
