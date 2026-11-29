@@ -1,91 +1,84 @@
-## Hi there 👋
 
-<!--
-**seonhaa/seonhaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=venom&color=auto&height=300&section=header&text=I'm%20SeonHaa&fontSize=90&desc=Dream%20of%20a%20developer&descAlignY=80&fontColor=000000" />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=150&section=header&text=SEONHA_&fontSize=60&fontColor=39FF88&animation=fadeIn&fontAlignY=50" width="100%"/>
+
+<a href="https://github.com/seonhaa">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=39FF88&center=true&vCenter=true&width=600&lines=Initializing+developer+profile...;Backend+Developer+in+Progress;Code.+Learn.+Build.+Repeat." />
+</a>
+
 </div>
 
+---
 
-  <h3 align="center">✨ Tech Stack ✨</h3>
-  <div align="center">
-    <img
-      src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />&nbsp
-    <img
-      src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=20232a" />&nbsp
-    <img
-      src="https://img.shields.io/badge/html5-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />&nbsp
-    <img
-      src="https://img.shields.io/badge/css3-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />&nbsp
-  </div>
+### `$ whoami`
 
-  <br />
+```shell
+seonhaa@github ~ % whoami
 
-  <h3 align="center">📚 Studying 📚</h3>
-  <div align="center">
-    <img
-      src="https://camo.githubusercontent.com/8d2dde0f614101199d98e4331ca4f349ea994437190dae63353a1823929e95da/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6f64652e6a732d3333393933333f7374796c653d666f722d7468652d6261646765266c6f676f3d6e6f6465646f746a73266c6f676f436f6c6f723d7768697465" />&nbsp
-    <img
-      src="https://camo.githubusercontent.com/bf2f08f2dc847a80500375f677d8e7ac983e43d32874ac7df6ca6f8ad30c6eee/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656163742d3631444146423f7374796c653d666f722d7468652d6261646765266c6f676f3d7265616374266c6f676f436f6c6f723d626c61636b" />&nbsp
-    <img
-      src="https://img.shields.io/badge/next.js-3578E5?style=for-the-badge&logo=nextdotjs&logoColor=black" />&nbsp
-  </div>
-  <h3 align="center">🛠 Tools 🛠</h3>
-  <div align="center">
-    <img
-      src="https://img.shields.io/badge/git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" />&nbsp
-    <img
-      src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" />&nbsp
-    <img
-      src="https://img.shields.io/badge/Notion-F3F3F3.svg?style=for-the-badge&logo=notion&logoColor=black" />&nbsp
-    <img
-      src="https://img.shields.io/badge/VSCode-2C2C32.svg?style=for-the-badge&logo=visual-studio-code&logoColor=22ABF3" />&nbsp
-  </div>
+> Backend Developer in Progress
+> Interested in Software Architecture
+> Passionate about Clean and Maintainable Code
+> Always learning, always building.
+```
 
-  <br />
+### `$ cat tech_stack.json`
 
-  <div align="center">
-    <picture>
-      <source
-        srcset="
-          https://github-readme-stats.vercel.app/api?username=seonha&show_icons=true&theme=tokyonight
-        "
-        media="(prefers-color-scheme: dark)" />
-      <source
-        srcset="
-          https://github-readme-stats.vercel.app/api?username=seonha&show_icons=true
-        "
-        media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=seonha&show_icons=true" />
-    </picture>
-  </div>
+```json
+{
+  "languages": ["Java", "JavaScript"],
+  "backend": ["Node.js", "Express.js"],
+  "frontend": ["React", "HTML", "CSS"],
+  "tools": ["Git", "IntelliJ IDEA", "VS Code"],
+  "os": "macOS"
+}
+```
 
-  <br />
+<div align="center">
 
-  <h3 align="center">📫 Contact 📫</h3>
-  <div align="center">
-    <a href="https://www.instagram.com/aahnoes/">
-      <img
-        src="https://img.shields.io/badge/instagram-1EBC8F?style=for-the-badge&logo=instagram&logoColor=white" />&nbsp
-    </a>
-    <a href="jhh8210@naver.com">
-      <img
-        src="https://img.shields.io/badge/jhh8210@naver.com-D14836?style=for-the-badge&logo=naver&logoColor=white" />&nbsp
-    </a>
-  </div>
+<img src="https://skillicons.dev/icons?i=java,js,nodejs,express,react,html,css&theme=dark"/>
 
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,apple&theme=dark"/>
 
+</div>
+
+### `$ ls ./learning`
+
+```shell
+drwxr-xr-x  Backend Development
+drwxr-xr-x  RESTful API
+drwxr-xr-x  Design Patterns
+drwxr-xr-x  Clean Architecture
+drwxr-xr-x  Network Programming
+drwxr-xr-x  Object-Oriented Programming
+```
+
+### `$ git stats`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=seonhaa&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39ff88&text_color=c9d1d9&icon_color=39ff88" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=seonhaa&layout=compact&hide_border=true&bg_color=0d1117&title_color=39ff88&text_color=c9d1d9" width="40%"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=seonhaa&bg_color=0d1117&color=39ff88&line=39ff88&point=ffffff&hide_border=true" width="100%"/>
+
+</div>
+
+### `$ echo $MOTTO`
+
+```shell
+"Make it work, make it right, make it fast."
+
+seonhaa@github ~ % █
+```
+
+---
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=seonhaa&color=39ff88&style=flat-square&label=PROFILE+VIEWS"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=40&section=footer" width="100%"/>
+
+</div>
