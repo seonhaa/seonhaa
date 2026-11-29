@@ -16,7 +16,7 @@
 ```shell
 seonhaa@github ~ % whoami
 
-> Backend Developer in Progress
+> Full Stack Developer in Progress
 > Interested in Software Architecture
 > Passionate about Clean and Maintainable Code
 > Always learning, always building.
